@@ -1,3 +1,6 @@
+12.3
+- Further Polish Translations updates from Lioheart via weblate.
+
 12.2
 - Further German Translations updates from DeanKuck via weblate.
 
